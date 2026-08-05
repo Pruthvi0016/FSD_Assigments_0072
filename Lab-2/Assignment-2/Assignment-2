@@ -1,0 +1,91 @@
+import profile from "./Profile.jpeg";
+
+function App() {
+
+  document.title = "Pruthvi Resume";
+  
+  return (
+    <div style={{
+      maxWidth: "800px",
+      margin: "30px auto",
+      padding: "20px",
+      fontFamily: "Arial",
+      border: "2px solid #ddd",
+      borderRadius: "10px",
+      boxShadow: "0 2px 10px rgba(0,0,0,0.2)"
+    }}>
+      <img
+  src={profile}
+  alt="Pruthvi"
+  style={{
+    width: "180px",
+    height: "180px",
+    borderRadius: "50%",
+    objectFit: "cover",
+    border: "6px solid white",
+    boxShadow:
+      "0 0 25px rgba(255,255,255,0.6), 0 15px 35px rgba(0,0,0,0.4)",
+    marginBottom: "20px",
+    display: "block",
+    marginLeft: "auto",
+    marginRight: "auto"
+  }}
+/>
+      <h1 style={{ textAlign: "center", color: "#1976d2" }}>
+        Pruthvi Gowda R
+      </h1>
+
+      <h3 style={{ textAlign: "center" }}>
+        BCA Student | RV University
+      </h3>
+
+      <hr />
+
+      <h2>About Me</h2>
+
+      <p>
+        I am a passionate BCA student interested in Full Stack Development, Web Development. I enjoy building responsive websites and learning new technologies.
+      </p>
+
+      <hr />
+
+      <h2>Education</h2>
+
+      <ul>
+        <li>BCA - RV University</li>
+      </ul>
+
+      <hr />
+
+      <h2>Skills</h2>
+
+      <ul>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+      </ul>
+
+      <hr />
+
+      <h2>Projects</h2>
+
+      <ul>
+        <li>Responsive Website using HTML, CSS and JavaScript</li>
+        <li>React Web Application</li>
+      </ul>
+
+      <hr />
+
+      <h2>Contact</h2>
+
+      <p>Email :Pruthvi@example.com</p>
+      <p>Phone : +91-9876543210</p>
+      <p>Location : Bangalore, Karnataka</p>
+
+    </div>
+  );
+}
+
+export default App;
